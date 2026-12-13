@@ -23,7 +23,13 @@ Status: in review on the Atlassian Marketplace.
 
 Shows on each page when it was moved, where to and who moved it, with a CSV export per space.
 
-Status: in development.
+Status: in review on the Atlassian Marketplace.
+
+### Page Tree Sorter for Confluence
+
+Keeps Confluence page trees sorted A to Z or by date, automatically, with preview and undo.
+
+Status: in review on the Atlassian Marketplace.
 
 ### Labels for Shopify
 
@@ -36,12 +42,6 @@ Status: in development.
 Short satisfaction surveys sent when a request closes.
 
 Status: paused.
-
-### Yarnwise (iOS, Android)
-
-Row counter, projects and yarn stash for knitters, with a lock-screen counter.
-
-Status: in development.
 
 ## Contact
 
