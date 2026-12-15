@@ -31,17 +31,17 @@ Keeps Confluence page trees sorted A to Z or by date, automatically, with previe
 
 Status: in review on the Atlassian Marketplace.
 
+### Deep Cascading Select for Jira
+
+Dependent dropdowns 1 to 5 levels deep, with CSV import and JQL search by any level.
+
+Status: in testing, planned for January.
+
 ### Labels for Shopify
 
 Exact-size barcode and price labels for product variants.
 
 Status: in development.
-
-### CSAT on Close for Jira Service Management
-
-Short satisfaction surveys sent when a request closes.
-
-Status: paused.
 
 ## Contact
 
